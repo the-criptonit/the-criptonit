@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39d353&height=160&section=header&text=CRIPTON&fontSize=42&fontColor=ffffff&fontAlignY=35" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39d353&height=160&section=header&text=CRIPTONIT&fontSize=42&fontColor=ffffff&fontAlignY=35" width="100%" alt="Header" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+CRIPTON+%F0%9F%91%8B;Logs+%E2%86%92+data+%E2%86%92+code+%E2%86%92+root+cause" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+CRIPTONIT+%F0%9F%91%8B;Logs+%E2%86%92+data+%E2%86%92+code+%E2%86%92+root+cause" alt="Typing intro" />
 
-<img src="https://komarev.com/ghpvc/?username=maiaextenda&label=Profile%20views&color=39d353&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=the-criptonit&base=125&label=Profile%20views&color=39d353&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -38,9 +38,9 @@
 
 <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
 
-<a href="https://github.com/maiaextenda/marble-machine"><img src="marbles.svg" alt="My contributions as a marble machine" width="100%" /></a>
+<a href="https://github.com/the-criptonit/marble-machine"><img src="marbles.svg" alt="My contributions as a marble machine" width="100%" /></a>
 
-<sub>Want one? <a href="https://github.com/maiaextenda/marble-machine">Get the marble machine</a></sub>
+<sub>Want one? <a href="https://github.com/the-criptonit/marble-machine">Get the marble machine</a></sub>
 
 </div>
 

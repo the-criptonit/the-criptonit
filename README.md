@@ -40,7 +40,9 @@
 
 <a href="https://github.com/the-criptonit/marble-machine"><img src="marbles.svg" alt="My contributions as a marble machine" width="100%" /></a>
 
-<sub>Want one? <a href="https://github.com/the-criptonit/marble-machine">Get the marble machine</a></sub>
+<a href="https://github.com/the-criptonit/the-criptonit/issues/new?title=marble&body=Just+press+Create.+Your+marble+will+start+the+machine."><img src="https://img.shields.io/badge/Drop_your_marble-7A4DF0?style=for-the-badge" alt="Drop your marble" /></a>
+
+<sub>Press the button, then <b>Create</b>, and your marble starts the machine. Want one of your own? <a href="https://github.com/the-criptonit/marble-machine">Get the marble machine</a></sub>
 
 </div>
 

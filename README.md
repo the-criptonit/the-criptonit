@@ -25,11 +25,11 @@
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#102](https://github.com/Skitourer/escale/pull/102) in [Skitourer/escale](https://github.com/Skitourer/escale)
-2. 🗣 Commented on [#5580](https://github.com/louislam/uptime-kuma/issues/5580#issuecomment-8007405308) in [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)
-3. 💪 Opened PR [#102](https://github.com/Skitourer/escale/pull/102) in [Skitourer/escale](https://github.com/Skitourer/escale)
-4. 🎉 Merged PR [#205](https://github.com/olerast67/voice-teleprompter-android/pull/205) in [olerast67/voice-teleprompter-android](https://github.com/olerast67/voice-teleprompter-android)
-5. 💪 Opened PR [#205](https://github.com/olerast67/voice-teleprompter-android/pull/205) in [olerast67/voice-teleprompter-android](https://github.com/olerast67/voice-teleprompter-android)
+1. ❗ Opened issue [#4](https://github.com/the-criptonit/the-criptonit/issues/4) in [the-criptonit/the-criptonit](https://github.com/the-criptonit/the-criptonit)
+2. 🎉 Merged PR [#102](https://github.com/Skitourer/escale/pull/102) in [Skitourer/escale](https://github.com/Skitourer/escale)
+3. 🗣 Commented on [#5580](https://github.com/louislam/uptime-kuma/issues/5580#issuecomment-8007405308) in [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)
+4. 💪 Opened PR [#102](https://github.com/Skitourer/escale/pull/102) in [Skitourer/escale](https://github.com/Skitourer/escale)
+5. 🎉 Merged PR [#205](https://github.com/olerast67/voice-teleprompter-android/pull/205) in [olerast67/voice-teleprompter-android](https://github.com/olerast67/voice-teleprompter-android)
 <!--END_SECTION:activity-->
 
 ### 📊 Contributions
